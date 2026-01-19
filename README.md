@@ -57,3 +57,5 @@ Bác sĩ
 - Mật khẩu: thangdo@123  
 
 ----------------------------------------------------------------
+<img width="1897" height="918" alt="Screenshot 2026-01-19 181524" src="https://github.com/user-attachments/assets/32ffc2df-e9ca-40c5-8076-8eb5b701dafb" />
+
