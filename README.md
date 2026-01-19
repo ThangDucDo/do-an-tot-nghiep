@@ -57,5 +57,14 @@ Bác sĩ
 - Mật khẩu: thangdo@123  
 
 ----------------------------------------------------------------
+ảnh màn hình
 <img width="1897" height="918" alt="Screenshot 2026-01-19 181524" src="https://github.com/user-attachments/assets/32ffc2df-e9ca-40c5-8076-8eb5b701dafb" />
+ảnh đăng nhập
+<img width="1865" height="818" alt="Screenshot 2026-01-19 181825" src="https://github.com/user-attachments/assets/c324fbc6-74f6-4692-9ed3-c661e8033b61" />
+ảnh trang admin
+<img width="1901" height="889" alt="Screenshot 2026-01-19 181702" src="https://github.com/user-attachments/assets/d21ef970-7a64-47c6-a641-9447d61eefb7" />
+ảnh trang chọn vấn đề tư vấn
+<img width="1894" height="886" alt="Screenshot 2026-01-19 181624" src="https://github.com/user-attachments/assets/81af02d0-07d3-416a-a236-e30b5e29fcf1" />
+ảnh trang call video
+<img width="1883" height="913" alt="Screenshot 2026-01-19 181802" src="https://github.com/user-attachments/assets/ed6e8131-8ccc-491b-9b4b-9ebf49afc71c" />
 
